@@ -1,3 +1,6 @@
+## v4.0.0-gygax75.3
+- Set `socket` to boolean `true` in `module.json` for Foundry v14 compatibility
+
 ## v4.0.0
 - v14 compatibility
 - Replaced token on the left tool bar with a crow (reference to psychopomps) to prevent confusion with "Unconstrained Movement" button
